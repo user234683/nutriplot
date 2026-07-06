@@ -73,7 +73,7 @@ If you have `uv` installed, it is recommended to use that. Otherwise, follow the
 
     ![Blank FDC Correlations Spreadsheet](docs/fdc-correlations-blank.png)
 
-5. For each food item, search the [USDA FDC Database](https://fdc.nal.usda.gov/) for the closest matching food. Input the FDC ID of the food. Use only foundation, SR Legacy, or FNDDS foods (do not use experimental or branded items). If a food is made up of multiple ingredients, you can specify a weighted sum of multiple fdc ids using the syntax coefficient1*fdc_id1 + coefficient2*fdc_id2 + ... . Only the relative ratios of the coefficients matters. The `predict_ingredient_coefficients` function can be used to assist in calculating the coefficients for simple combinations. See more info below.
+5. For each food item, search the [USDA FDC Database](https://fdc.nal.usda.gov/) for the closest matching food. Input the FDC ID of the food. Use only foundation, SR Legacy, or FNDDS foods (do not use experimental or branded items). If a food is made up of multiple ingredients, you can specify a weighted sum of multiple fdc ids using the syntax `coefficient1*fdc_id1 + coefficient2*fdc_id2 + ...` . Only the relative ratios of the coefficients matters. The `predict_ingredient_coefficients` function can be used to assist in calculating the coefficients for simple combinations. See more info below.
 
     The function `fdc.search` can be used for quicker searching of fdc, though it is currently a dumber search than the fdc website. Example: `fdc.search('orange juice')`. See documentation below.
 
@@ -259,8 +259,8 @@ wl.foods, wl.food_diary, wl.food_diary_joined, fdc.fdc_foods
 
 # Contributing
 
-See the CONTRIBUTING.md file.
+See the [CONTRIBUTING.md](CONTRIBUTING.md) file.
 
 # License
 
-This project is licensed under the GNU GPLv3 or any later version.
+This project is licensed under the [GNU GPLv3](LICENSE.md) or any later version.
