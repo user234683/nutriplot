@@ -19,6 +19,7 @@
 !/interventions.py
 !/track_and_graph.py
 !/nutrient-table.csv
+!/food_codes/
 !/food_codes/*.xlsx
 !/food_codes/*.csv
 !/plt_util.py
@@ -28,6 +29,7 @@
 !/README.md
 !/LICENSE.md
 !/CONTRIBUTING.md
+!/docs/
 !/docs/*.csv
 !/docs/*.png
 
